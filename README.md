@@ -2,7 +2,7 @@
 
 A mock e-commerce product listing page (PLP) built with Next.js 16, React 19, TypeScript and Tailwind CSS, using data from the [Fake Store API](https://fakestoreapi.com).
 
-## **A point I forgot to mention for further improvement would be server-side rendering. This would have huge benefits in terms of performance and is well supported within the Next.js ecosystem**
+## **A point I forgot to mention for further improvement would be server-side rendering, particularly for filtering. This would have huge benefits in terms of performance and is well supported within the Next.js ecosystem. Would also allow for filtered pages to be shared directly via a URL query param implementation if needed.**
 
 **Features:**
 
